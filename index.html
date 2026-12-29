@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matias Daniel Campos | Desarrollador Web Full Stack</title>
+  <meta name="description" content="Desarrollo de sitios web responsive, tiendas online (e-commerce) y aplicaciones web a medida con base de datos." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">&lt;Matias Daniel Campos<span>/&gt;</span></a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+        ☰
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#servicios">Servicios</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#stack">Tecnologías</a>
+        <a href="#contacto" class="btn btn-primary btn-sm">Hablemos</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="badge">
+        <span class="dot"></span>
+        Disponible para proyectos freelance
+      </div>
+      <h1>
+        Desarrollo sitios web, e-commerce y apps a medida que <span>impulsan tu negocio.</span>
+      </h1>
+      <p class="hero-text">
+        Soy <strong>Matias Daniel Campos</strong>, Desarrollador Web Full Stack. Ayudo a emprendedores, comercios y empresas a digitalizar sus ventas y procesos con soluciones rápidas, seguras y adaptadas a celulares. Al mejor costo!
+      </p>
+      <div class="hero-actions">
+        <a href="#proyectos" class="btn btn-primary">Ver proyectos funcionales</a>
+        <a href="https://wa.me/542213185495?text=Hola%20Matias Daniel Campos,%20vi%20tu%20portfolio%20y%20quiero%20consultarte%20por%20un%20proyecto%20web" target="_blank" rel="noopener" class="btn btn-secondary">
+          Consultar por WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Servicios -->
+  <section id="servicios" class="section section-alt">
+    <div class="container">
+      <h2>¿En qué puedo ayudarte?</h2>
+      <p class="section-subtitle">Soluciones claras, con plazos definidos y listas para salir a producción.</p>
+
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-number">01</div>
+          <h3>Sitios Web &amp; Landing Pages</h3>
+          <p>
+            Páginas modernas, rápidas y 100% adaptables a celulares. Ideales para presentar servicios, captar consultas por WhatsApp y mejorar tu presencia online.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-number">02</div>
+          <h3>Tiendas Online (E-commerce)</h3>
+          <p>
+            Catálogos de productos con carrito de compras, filtros, integración con medios de pago y panel para que administres tus precios y stock fácilmente.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-number">03</div>
+          <h3>Apps Web con Login y Base de Datos</h3>
+          <p>
+            Sistemas internos a medida: registro de usuarios, control de inventario, gestión de turnos o paneles administrativos conectados a bases de datos seguras.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Proyectos -->
+  <section id="proyectos" class="section">
+    <div class="container">
+      <div class="section-header-flex">
+        <div>
+          <h2>Proyectos destacados</h2>
+          <p class="section-subtitle">Demostraciones funcionales listas para probar en vivo.</p>
+        </div>
+
+        <!-- Filtros JS -->
+        <div class="filter-buttons" id="filterButtons">
+          <button class="filter-btn active" data-filter="all">Todos</button>
+          <button class="filter-btn" data-filter="web">Web Responsive</button>
+          <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
+          <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="projectsGrid">
+        <!-- Proyecto 1 -->
+        <article class="card project-card" data-category="web">
+          <div>
+            <span class="tag">Web Responsive</span>
+            <h3>Landing Comercial + Boton de conntacto por WhatsApp</h3>
+            <p>
+              Sitio institucional optimizado para dispositivos móviles con formulario de contacto, menu interactivo y contacto directo por WhatsApp.
+            </p>
+            <div class="tech-list">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>React</span>
+            </div>
+          </div>
+          <div class="card-footer">
+            <a href="https://titux333.github.io/softParadeCells/" target="_blank" rel="noopener" class="link-primary">Ver Demo →</a>
+            <a href="https://github.com/titux333/softParadeCells" target="_blank" rel="noopener" class="link-muted">Código</a>
+          </div>
+        </article>
+
+        <!-- Proyecto 2 -->
+        <article class="card project-card" data-category="ecommerce">
+          <div>
+            <span class="tag">E-commerce</span>
+            <h3>Tienda Online &amp; Panel Admin</h3>
+            <p>
+              Catálogo dinámico con búsqueda por categorías, carrito persistente, cálculo de totales y gestión simple de productos y stock.
+            </p>
+            <div class="tech-list">
+              <span>React</span>
+              <span>Node.js</span>
+              <span>API REST</span>
+            </div>
+          </div>
+          <div class="card-footer">
+            <a href="https://titux333.github.io/softparade/" target="_blank" rel="noopener" class="link-primary">Ver Demo →</a>
+            <a href="https://github.com/titux333/softparade" target="_blank" rel="noopener" class="link-muted">Código</a>
+          </div>
+        </article>
+
+        <!-- Proyecto 3 -->
+        <article class="card project-card" data-category="fullstack">
+          <div>
+            <span class="tag">Full Stack App</span>
+            <h3>Sistema de Gestión con Login</h3>
+            <p>
+              Aplicación con registro e inicio de sesión de usuarios, rutas protegidas y base de datos para administrar registros en tiempo real.
+            </p>
+            <div class="tech-list">
+              <span>React</span>
+              <span>Python / Node</span>
+              <span>SQL / Auth</span>
+            </div>
+          </div>
+          <div class="card-footer">
+            <a href="https://titux333.github.io/gestion/" target="_blank" rel="noopener" class="link-primary">Ver Demo →</a>
+            <a href="https://github.com/titux333/gestion" target="_blank" rel="noopener" class="link-muted">Código</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stack Tecnológico -->
+  <section id="stack" class="section section-alt">
+    <div class="container">
+      <h2>Tecnologías y herramientas</h2>
+      <p class="section-subtitle">Stack moderno para construir aplicaciones rápidas y mantenibles.</p>
+
+      <div class="stack-grid">
+        <div class="stack-item">HTML5 &amp; CSS3</div>
+        <div class="stack-item">JavaScript (ES6+)</div>
+        <div class="stack-item">React</div>
+        <div class="stack-item">Node.js &amp; Express</div>
+        <div class="stack-item">Python</div>
+        <div class="stack-item">Bases de Datos SQL / NoSQL</div>
+        <div class="stack-item">Git &amp; GitHub</div>
+        <div class="stack-item">Integración de APIs</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="section">
+    <div class="container contact-box">
+      <h2>¿Tenés una idea o necesitás mejorar tu web?</h2>
+      <p class="section-subtitle">
+        Contame qué necesitás y te respondo en el día con una propuesta clara de tiempos y presupuesto.
+      </p>
+
+      <div class="contact-actions">
+        <a href="https://wa.me/542213185495?text=Hola%20Matias Daniel Campos,%20quiero%20consultar%20por%20un%20desarrollo%20web" target="_blank" rel="noopener" class="btn btn-primary">
+          Escribir por WhatsApp
+        </a>
+        <button id="copyEmailBtn" class="btn btn-secondary" data-email="[tituxandronicux333@gmail.com]">
+          tituxandronicux333@gmail.com
+        </button>
+      </div>
+
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/matias-campos-4b21a5324" target="_blank" rel="noopener">LinkedIn</a>
+        <span>·</span>
+        <a href="https://github.com/titux333" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Matias Daniel Campos · Desarrollador Web Full Stack</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
